@@ -25,7 +25,7 @@ include $(GNUSTEP_MAKEFILES)/common.make
 VERSION = 0.1
 PACKAGE_NAME = UserManager
 APP_NAME = UserManager
-UserManager_APPLICATION_ICON = UserManager.tiff
+UserManager_APPLICATION_ICON = UserManager.App.tiff
 
 
 #
@@ -41,7 +41,7 @@ Resources/UserDefaults.gorm \
 Resources/Template.gorm \
 Resources/User.gorm \
 Resources/InfoPanel.gorm \
-Resources/UserManager.tiff 
+Resources/UserManager.App.tiff 
 
 
 #

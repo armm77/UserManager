@@ -1,7 +1,8 @@
 {
-    APPLICATIONICON = "UserManager.tiff";
+    APPLICATIONICON = "UserManager.App.tiff";
     "APP_DOCUMENT_BASED" = NO;
     "APP_TYPE" = GORM;
+    "BUILDER_STRIP" = YES;
     "BUILDER_TARGETS" = (
 	all,
 	install,
@@ -25,7 +26,7 @@
 	"AppController.h"
     );
     IMAGES = (
-	"UserManager.tiff"
+	"UserManager.App.tiff"
     );
     INSTALLDIR = "$(HOME)/GNUstep";
     INTERFACES = (
@@ -61,12 +62,12 @@
     );
     "PROJECT_COPYRIGHT" = "Copyright (C) 2020";
     "PROJECT_COPYRIGHT_DESC" = GPL;
-    "PROJECT_CREATOR" = me;
+    "PROJECT_CREATOR" = armm77;
     "PROJECT_DESCRIPTION" = "User Manager";
     "PROJECT_DOCUMENTTYPES" = (
     );
     "PROJECT_GROUP" = "No group avaliable!";
-    "PROJECT_MAINTAINER" = me;
+    "PROJECT_MAINTAINER" = armm77;
     "PROJECT_NAME" = UserManager;
     "PROJECT_RELEASE" = "0.1";
     "PROJECT_SUMMARY" = "No summary avaliable!";
@@ -85,17 +86,6 @@
 	"UserManagerInfo.plist"
     );
     "USER_LANGUAGES" = (
-	English,
-	Ukrainian,
-	German,
-	Dutch,
-	Spanish,
-	French,
-	Italian,
-	Slovak,
-	Hungarian,
-	Russian,
-	TraditionalChinese,
-	Korean
+	English
     );
 }
