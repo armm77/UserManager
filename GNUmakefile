@@ -3,6 +3,15 @@
 #
 ifeq ($(GNUSTEP_MAKEFILES),)
  GNUSTEP_MAKEFILES := $(shell gnustep-config --variable=GNUSTEP_MAKEFILES 2>/dev/null)
+  ifeq ($(GNUSTEP_MAKEFILES),)
+    $(warning )
+    $(warning Unable to obtain GNUSTEP_MAKEFILES setting from gnustep-config!)
+    $(warning Perhaps gnustep-make is not properly installed,)
+    $(warning so gnustep-config is not in your PATH.)
+    $(warning )
+    $(warning Your PATH is currently $(PATH))
+    $(warning )
+  endif
 endif
 ifeq ($(GNUSTEP_MAKEFILES),)
  $(error You need to set GNUSTEP_MAKEFILES before compiling!)
@@ -16,7 +25,7 @@ include $(GNUSTEP_MAKEFILES)/common.make
 VERSION = 0.1
 PACKAGE_NAME = UserManager
 APP_NAME = UserManager
-UserManager_APPLICATION_ICON = UserManager.App-apn.tiff
+UserManager_APPLICATION_ICON = UserManager.tiff
 
 
 #
@@ -32,7 +41,7 @@ Resources/UserDefaults.gorm \
 Resources/Template.gorm \
 Resources/User.gorm \
 Resources/InfoPanel.gorm \
-Resources/UserManager.App-apn.tiff 
+Resources/UserManager.tiff 
 
 
 #
@@ -42,7 +51,7 @@ UserManager_HEADER_FILES = \
 AppController.h
 
 #
-# Class files
+# Objective-C Class files
 #
 UserManager_OBJC_FILES = \
 AppController.m

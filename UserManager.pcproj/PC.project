@@ -1,5 +1,5 @@
 {
-    APPLICATIONICON = "UserManager.App-apn.tiff";
+    APPLICATIONICON = "UserManager.tiff";
     "APP_DOCUMENT_BASED" = NO;
     "APP_TYPE" = GORM;
     "BUILDER_TARGETS" = (
@@ -25,7 +25,7 @@
 	"AppController.h"
     );
     IMAGES = (
-	"UserManager.App-apn.tiff"
+	"UserManager.tiff"
     );
     INSTALLDIR = "$(HOME)/GNUstep";
     INTERFACES = (
@@ -71,7 +71,7 @@
     "PROJECT_RELEASE" = "0.1";
     "PROJECT_SUMMARY" = "No summary avaliable!";
     "PROJECT_TYPE" = Application;
-    "PROJECT_URL" = "";
+    "PROJECT_URL" = "https://github.com/armm77/UserManager";
     "SEARCH_HEADER_DIRS" = (
     );
     "SEARCH_LIB_DIRS" = (
