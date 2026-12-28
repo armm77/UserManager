@@ -1,6 +1,4 @@
-
-.DS_Store
-UserManager.app
-UserManager.pcproj.backup
-GNUmakefile~
-obj
+obj/
+*.app/
+*.core
+Service/usermanagerd

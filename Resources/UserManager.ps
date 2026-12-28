@@ -1,0 +1,20 @@
+%!PS-Adobe-3.0
+% The icon of UserManager, 48 x 48: the card of a user.
+<< /PageSize [48 48] >> setpagedevice
+/box { /h exch def /w exch def moveto w 0 rlineto 0 h rlineto w neg 0 rlineto closepath } def
+/rb { /h exch def /w exch def /y exch def /x exch def x y w h box fill } def
+% x y w h: raised edge, light on top and left, dark below and on the right
+/edge { /h exch def /w exch def /y exch def /x exch def 1 setlinewidth
+  1 setgray x .5 add y .5 add moveto 0 h 1 sub rlineto w 1 sub 0 rlineto stroke
+  .33 setgray x w add .5 sub y h add .5 sub moveto 0 h 1 sub neg rlineto w 1 sub neg 0 rlineto stroke } def
+/oval { /ry exch def /rx exch def gsave translate rx ry scale 0 0 1 0 360 arc closepath fill grestore } def
+% x y s: head and shoulders, 20 x 22 by the scale s, the middle of its base in x y
+/bust { gsave /s exch def translate s s scale
+  -10 0 moveto -10 5 -7 7.5 -3 8.5 curveto -3 11 lineto 3 11 lineto 3 8.5 lineto 7 7.5 10 5 10 0 curveto closepath fill
+  0 15 4.6 5.8 oval grestore } def
+.25 setgray 5 6 41 31 rb
+.98 .93 .86 setrgbcolor 2 9 41 31 rb 2 9 41 31 edge
+.45 .5 .66 setrgbcolor 5 13 16 22 rb
+gsave 5 13 16 22 box clip newpath .1 setgray 13 13 .86 bust grestore .3 setgray 1 setlinewidth 5.5 13.5 15 21 box stroke
+.72 .16 .14 setrgbcolor 24 32 16 3 rb .4 setgray 24 27 16 1 rb 24 23 12 1 rb 24 19 16 1 rb 24 15 9 1 rb
+showpage
