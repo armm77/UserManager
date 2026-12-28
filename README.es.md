@@ -27,8 +27,6 @@ La aplicación sale en el idioma del escritorio; aquí está en inglés.
 
 ![Los grupos y sus usuarios](Screenshots/Groups.png)
 
-![El panel de información](Screenshots/Info.png)
-
 Las personas de las capturas son inventadas.
 
 ## Requisitos

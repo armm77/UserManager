@@ -25,8 +25,6 @@ left, and everything about the person chosen on the right.
 
 ![The groups and their users](Screenshots/Groups.png)
 
-![The information panel](Screenshots/Info.png)
-
 The people in the screenshots are made up.
 
 ## Requirements
