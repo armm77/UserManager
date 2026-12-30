@@ -645,8 +645,8 @@ static NSString *PasswordProblem(NSString *password, NSString *again)
 
 - (BOOL)validateMenuItem:(NSMenuItem *)item
 {
-    if ([item action] == @selector(save:)) return _edited;
-    if ([item action] == @selector(newUser:) || [item action] == @selector(newGroup:)) return _canChange;
+    if (sel_isEqual([item action], @selector(save:))) return _edited;
+    if (sel_isEqual([item action], @selector(newUser:)) || sel_isEqual([item action], @selector(newGroup:))) return _canChange;
     return YES;
 }
 @end
